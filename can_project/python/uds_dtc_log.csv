@@ -1,0 +1,4 @@
+Timestamp,DTC_Code,Description
+2025-10-08T15:28:33.769368,P0217,Engine over-temperature condition (cooling system failure or insufficient coolant)
+2025-10-08T15:28:34.769968,P0128,Engine coolant not reaching proper operating temperature (stuck-open thermostat)
+2025-10-08T15:28:38.772623,P0128,Engine coolant not reaching proper operating temperature (stuck-open thermostat)
